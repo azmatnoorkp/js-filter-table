@@ -3,7 +3,7 @@ const employees = [
     {name: "Sara Ahmed", phone: "0301-7654321", address: "Lahore", salary: "$1500", role: "Accountant"},
     {name: "Usman Riaz", phone: "0302-9876543", address: "Islamabad", salary: "$1800", role: "Developer"},
     {name: "Ayesha Malik", phone: "0303-1237890", address: "Peshawar", salary: "$1600", role: "HR"},
-    {name: "Zain Ali", phone: "0304-4561230", address: "Quetta", salary: "$1900", role: "Developer"},
+    {name: "Zain Saad", phone: "0304-4561230", address: "Quetta", salary: "$1900", role: "Developer"},
     {name: "Hina Shah", phone: "0305-7890123", address: "Multan", salary: "$1700", role: "Designer"}
 ];
 
