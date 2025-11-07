@@ -1,10 +1,10 @@
 const employees = [
-    {name: "Ali Khan", phone: "0300-1234567", address: "Karachi", salary: "$2000", role: "Manager"},
-    {name: "Sara Ahmed", phone: "0301-7654321", address: "Lahore", salary: "$1500", role: "Accountant"},
-    {name: "Usman Riaz", phone: "0302-9876543", address: "Islamabad", salary: "$1800", role: "Developer"},
-    {name: "Ayesha Malik", phone: "0303-1237890", address: "Peshawar", salary: "$1600", role: "HR"},
-    {name: "Zain Saad", phone: "0304-4561230", address: "Quetta", salary: "$1900", role: "Developer"},
-    {name: "Hina Shah", phone: "0305-7890123", address: "Multan", salary: "$1700", role: "Designer"}
+    {name: "Ali Khan", phone: "0300-1234567", address: "Karachi", salary: "20000", role: "Manager"},
+    {name: "Sara Ahmed", phone: "0301-7654321", address: "Karachi", salary: "15000", role: "Accountant"},
+    {name: "Usman Riaz", phone: "0302-9876543", address: "Islamabad", salary: "18000", role: "Developer"},
+    {name: "Ayesha Malik", phone: "0303-1237890", address: "Karachi", salary: "16000", role: "HR"},
+    {name: "Zain Saad", phone: "0304-4561230", address: "Quetta", salary: "19000", role: "Developer"},
+    {name: "Hina Shah", phone: "0305-7890123", address: "Multan", salary: "17000", role: "Designer"}
 ];
 
 const tableBody = document.getElementById('tableBody');
